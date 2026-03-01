@@ -1,0 +1,10 @@
+langchain-community==0.4.1
+langchain-huggingface==1.2.0
+langchain-qdrant==1.1.0
+qdrant-client==1.16.2
+rank_bm25==0.2.2
+langchain-groq==1.1.2
+pypdf==6.7.0
+sentence-transformers==5.2.2
+python-dotenv==1.2.1
+rich==14.3.2
